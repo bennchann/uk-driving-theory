@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="UK driving theory">
+  <rect width="512" height="512" fill="#0f766e"/>
+  <rect x="170" y="150" width="172" height="212" rx="26" fill="#ffffff"/>
+  <path d="M224 196 h34 v90 h60 v34 H224 z" fill="#dc2626"/>
+</svg>
