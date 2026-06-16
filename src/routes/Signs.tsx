@@ -9,7 +9,9 @@ const FILTERS: { id: SignCategory | 'all'; label: string }[] = [
   { id: 'all', label: 'All' },
   { id: 'regulatory', label: 'Orders' },
   { id: 'warning', label: 'Warnings' },
+  { id: 'roadworks', label: 'Roadworks' },
   { id: 'information', label: 'Information' },
+  { id: 'direction', label: 'Direction' },
 ];
 
 export function Signs() {
